@@ -1,6 +1,6 @@
 # Hi, I'm Jan
 
-I'm a Unity developer from Warsaw, focused on game architecture, editor tools and optimization. I was most recently Lead Programmer on [Copa City](https://store.steampowered.com/app/2210520/) (PC, PlayStation 5, Xbox Series X|S).
+I'm a Unity developer from Warsaw, focused on game architecture, editor tools and optimization.
 
 ## What drives me
 
